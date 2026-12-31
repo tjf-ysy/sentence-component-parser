@@ -62,6 +62,5 @@ cp.retort("穿白大褂的医生站在门旁")   # 成分倒序
 ## 关于
 
 模型为作者独立手写、从零训练，未使用任何第三方预训练模型或 NLP 成品。
-配套项目：长篇原创小说《脑机》及其本地索引检索程序 → [tjf-ysy/tjf-ysy-novel-app](https://github.com/tjf-ysy/tjf-ysy-novel-app)
 
 许可与免责见 [LEGAL_NOTICE.md](LEGAL_NOTICE.md)。
